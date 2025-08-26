@@ -1,0 +1,1 @@
+void print(int ret, double *x_1, double *x_2);
